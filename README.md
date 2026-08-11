@@ -1,3 +1,5 @@
+
+
 # npm2debian
 **npm2debian** is a command line tool to convert packages from npmjs.org repository to Debian packages.
 
@@ -27,7 +29,7 @@ Contributions are welcome, we have [some tasks](https://github.com/arikon/npm2de
 
 ## Environment
 
-  These environmanet variables are used during the packaging:
+  These environment variables are used during the packaging:
 
 	EMAIL="email@address"
 	DEBFULLNAME="Maintainer Full Name"
